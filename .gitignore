@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.egg-info/
+/build/
+/dist/
+/output/
+# The example rasters are rebuilt in a few seconds; only the small outputs are kept.
+example/output/*.tif

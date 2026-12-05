@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sensorsopt"
+version = "1.0"
+description = "Placement of meteorological sensors over a digital surface model with a genetic algorithm"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Niko Lukač" }]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.22",
+    "scipy>=1.8",
+    "numba>=0.56",
+    "rasterio>=1.3",
+    "matplotlib>=3.5",
+]
+
+[project.optional-dependencies]
+gpu = ["cupy-cuda12x>=13"]
+lidar = ["laspy[lazrs]>=2.4", "pyproj>=3.4"]
+
+[project.scripts]
+sensorsopt = "sensorsopt.cli:main"
+
+[tool.setuptools]
+packages = ["sensorsopt"]

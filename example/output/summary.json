@@ -1,0 +1,53 @@
+{
+  "dsm": "example/dsm.tif",
+  "classes_tif": "example/classes.tif",
+  "device": "GPU (NVIDIA GeForce RTX 4090)",
+  "parameters": {
+    "hres": 10.0,
+    "vres": 10.0,
+    "svf_mode": "relative",
+    "classes": [
+      2,
+      3,
+      6
+    ],
+    "svf_min": 0.85,
+    "slope_max": 5.0,
+    "boundary": 25.0,
+    "sensors": 30,
+    "population": 100,
+    "generations": 5000,
+    "min_dist": 50.0,
+    "dist_ref": null,
+    "weights": [
+      0.4,
+      0.3,
+      0.3
+    ],
+    "seed": 1,
+    "no_rasters": false,
+    "no_figure": false
+  },
+  "grid": {
+    "cols": 1000,
+    "rows": 1000,
+    "cell_m": 0.5,
+    "crs_epsg": 3794
+  },
+  "candidates": 32799,
+  "area_m2": 199124.75,
+  "result": {
+    "fitness": 0.8422381863946911,
+    "dist_ref_m": 87.54607473203923,
+    "d_avg": 0.8983602651776244,
+    "svf_avg": 0.9661561846733093,
+    "slope_avg_deg": 0.8236381503829558,
+    "nearest_min_m": 67.09135562797938,
+    "nearest_mean_m": 79.3189359084756
+  },
+  "timings_s": {
+    "dsm_slope_s": 0.08,
+    "svf_s": 0.047,
+    "ga_s": 0.757
+  }
+}

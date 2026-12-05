@@ -1,0 +1,551 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "id": 1,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     548931.25,
+     157725.25,
+     267.08
+    ]
+   },
+   "properties": {
+    "id": 1,
+    "class": 6,
+    "svf": 0.963,
+    "slope_deg": 0.0
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 2,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     549155.25,
+     157734.75,
+     263.8
+    ]
+   },
+   "properties": {
+    "id": 2,
+    "class": 6,
+    "svf": 0.941,
+    "slope_deg": 0.52
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 3,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     548926.25,
+     158089.75,
+     290.51
+    ]
+   },
+   "properties": {
+    "id": 3,
+    "class": 6,
+    "svf": 0.944,
+    "slope_deg": 0.13
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 4,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     548824.25,
+     158130.25,
+     304.16
+    ]
+   },
+   "properties": {
+    "id": 4,
+    "class": 6,
+    "svf": 0.978,
+    "slope_deg": 0.29
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 5,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     549114.75,
+     157807.75,
+     277.63
+    ]
+   },
+   "properties": {
+    "id": 5,
+    "class": 6,
+    "svf": 0.978,
+    "slope_deg": 2.46
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 6,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     549086.75,
+     157985.75,
+     283.66
+    ]
+   },
+   "properties": {
+    "id": 6,
+    "class": 6,
+    "svf": 0.951,
+    "slope_deg": 2.55
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 7,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     548960.25,
+     157785.75,
+     272.82
+    ]
+   },
+   "properties": {
+    "id": 7,
+    "class": 6,
+    "svf": 0.963,
+    "slope_deg": 0.41
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 8,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     549073.25,
+     158069.25,
+     300.69
+    ]
+   },
+   "properties": {
+    "id": 8,
+    "class": 6,
+    "svf": 1.0,
+    "slope_deg": 0.29
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 9,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     548726.25,
+     157959.25,
+     281.74
+    ]
+   },
+   "properties": {
+    "id": 9,
+    "class": 6,
+    "svf": 0.929,
+    "slope_deg": 0.11
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 10,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     548858.25,
+     157913.25,
+     281.49
+    ]
+   },
+   "properties": {
+    "id": 10,
+    "class": 6,
+    "svf": 0.929,
+    "slope_deg": 1.43
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 11,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     548932.25,
+     157940.75,
+     288.89
+    ]
+   },
+   "properties": {
+    "id": 11,
+    "class": 6,
+    "svf": 0.994,
+    "slope_deg": 0.24
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 12,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     548927.25,
+     157866.25,
+     285.67
+    ]
+   },
+   "properties": {
+    "id": 12,
+    "class": 6,
+    "svf": 0.969,
+    "slope_deg": 1.57
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 13,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     549172.25,
+     158017.25,
+     292.85
+    ]
+   },
+   "properties": {
+    "id": 13,
+    "class": 6,
+    "svf": 0.994,
+    "slope_deg": 2.39
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 14,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     548771.25,
+     158062.25,
+     288.5
+    ]
+   },
+   "properties": {
+    "id": 14,
+    "class": 6,
+    "svf": 0.978,
+    "slope_deg": 1.59
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 15,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     549013.75,
+     157726.75,
+     270.24
+    ]
+   },
+   "properties": {
+    "id": 15,
+    "class": 6,
+    "svf": 0.935,
+    "slope_deg": 0.11
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 16,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     548889.25,
+     157780.75,
+     273.92
+    ]
+   },
+   "properties": {
+    "id": 16,
+    "class": 6,
+    "svf": 0.972,
+    "slope_deg": 0.46
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 17,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     548809.75,
+     157979.25,
+     281.5
+    ]
+   },
+   "properties": {
+    "id": 17,
+    "class": 6,
+    "svf": 0.92,
+    "slope_deg": 0.35
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 18,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     549019.75,
+     157930.25,
+     289.17
+    ]
+   },
+   "properties": {
+    "id": 18,
+    "class": 6,
+    "svf": 0.988,
+    "slope_deg": 0.8
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 19,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     548821.25,
+     157757.75,
+     269.16
+    ]
+   },
+   "properties": {
+    "id": 19,
+    "class": 6,
+    "svf": 0.966,
+    "slope_deg": 0.53
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 20,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     548850.25,
+     158050.75,
+     290.65
+    ]
+   },
+   "properties": {
+    "id": 20,
+    "class": 6,
+    "svf": 0.981,
+    "slope_deg": 0.46
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 21,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     549157.75,
+     158112.75,
+     298.9
+    ]
+   },
+   "properties": {
+    "id": 21,
+    "class": 6,
+    "svf": 0.975,
+    "slope_deg": 1.94
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 22,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     548781.75,
+     157891.25,
+     289.95
+    ]
+   },
+   "properties": {
+    "id": 22,
+    "class": 6,
+    "svf": 0.935,
+    "slope_deg": 0.0
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 23,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     549011.25,
+     158019.75,
+     291.72
+    ]
+   },
+   "properties": {
+    "id": 23,
+    "class": 6,
+    "svf": 0.988,
+    "slope_deg": 1.13
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 24,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     548983.75,
+     158150.25,
+     294.99
+    ]
+   },
+   "properties": {
+    "id": 24,
+    "class": 6,
+    "svf": 0.978,
+    "slope_deg": 0.54
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 25,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     549043.75,
+     157789.75,
+     273.97
+    ]
+   },
+   "properties": {
+    "id": 25,
+    "class": 6,
+    "svf": 0.941,
+    "slope_deg": 0.24
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 26,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     549055.75,
+     158167.25,
+     290.94
+    ]
+   },
+   "properties": {
+    "id": 26,
+    "class": 6,
+    "svf": 0.978,
+    "slope_deg": 0.29
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 27,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     549152.75,
+     157891.75,
+     287.73
+    ]
+   },
+   "properties": {
+    "id": 27,
+    "class": 6,
+    "svf": 1.0,
+    "slope_deg": 1.25
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 28,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     548742.25,
+     157802.25,
+     276.29
+    ]
+   },
+   "properties": {
+    "id": 28,
+    "class": 6,
+    "svf": 0.96,
+    "slope_deg": 1.21
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 29,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     548725.25,
+     158138.25,
+     294.24
+    ]
+   },
+   "properties": {
+    "id": 29,
+    "class": 6,
+    "svf": 0.988,
+    "slope_deg": 1.07
+   }
+  },
+  {
+   "type": "Feature",
+   "id": 30,
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     548999.25,
+     157847.25,
+     282.16
+    ]
+   },
+   "properties": {
+    "id": 30,
+    "class": 6,
+    "svf": 0.966,
+    "slope_deg": 0.33
+   }
+  }
+ ],
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:EPSG::3794"
+  }
+ }
+}
